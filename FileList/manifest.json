@@ -8,7 +8,7 @@
   "mainDllSHA256": "177B69E6D5379A3DE395CBDEA7801FDBB3037F15D98EE33AC6C39A66B481E428",
   "serverInfoSHA256": "6813D5394A3D4DD6FD7BD3FD9FF47D99E1853470BD45E06ED6D589BC76C1B2F4",
   "fileCount": 6948,
-  "bytes": 855082747,
+  "bytes": 855082763,
   "launch": "Launcher.exe",
   "launcherIncluded": true,
   "runtimeTest": "Launcher compilado y manifiesto firmado verificado localmente; lanzamiento y actualizacion en linea pendientes de prueba manual",
