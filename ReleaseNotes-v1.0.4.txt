@@ -1,0 +1,8 @@
+OscuroDiamante 99B+ — Cliente público v1.0.4
+
+- Incorpora el minimapa revisado: TAB para abrir/cerrar, teclas + y - para zoom, giro de 180 grados.
+- Conserva main.exe y el launcher firmado existente.
+- Actualiza ServerInfo.sse al perfil público cuyo hash acepta el servidor oficial actual.
+- Main.dll SHA-256: 04E83130DCEE933A6F0E026E9D2871077D74A8DEFB78EB465E14AAD8EEEF858C.
+- ServerInfo.sse SHA-256: 7C8D7932B8E21687DF7905289098470FE7A578884BBB322E11F087032664FD61.
+- La prueba de actualización del launcher y conexión desde una PC externa queda pendiente.

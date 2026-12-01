@@ -14,3 +14,7 @@ GameServer: la dirección y el puerto son anunciados por ConnectServer.
 Versión del cliente: 0.99.28.
 
 El acceso requiere que el servidor esté disponible. La conexión desde una red externa debe validarse desde esa red.
+
+Minimapa v1.0.4
+- TAB abre o cierra el minimapa.
+- + y - ajustan el zoom; el mapa se muestra girado 180 grados.
