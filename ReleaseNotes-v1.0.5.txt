@@ -1,0 +1,8 @@
+OscuroDiamante 99B+ — Cliente público v1.0.5
+
+- Reconstruido desde el contenido actual del cliente oficial privado.
+- Actualiza Main.dll a la integración oficial vigente y Minimap.ini al perfil que esa DLL interpreta (FlipX=0, FlipY=1).
+- Conserva el launcher y updater públicos ya configurados para autoactualizar desde este repositorio.
+- Conserva ServerInfo.sse del perfil público; no incluye la configuración LAN del cliente privado.
+- El texto/campos blancos del minimapa siguen pendientes de corrección y validación visual.
+- La actualización automática desde instalaciones 1.0.4 debe validarse después de publicar el feed firmado.

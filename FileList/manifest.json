@@ -1,17 +1,17 @@
 {
-  "package": "OscuroDiamante 99B+ - Cliente publico v1.0.4",
-  "source": "Distribucion publica OscuroDiamante",
+  "package": "OscuroDiamante 99B+ - Cliente publico v1.0.5",
+  "source": "Cliente oficial actual con perfil de distribucion publica",
   "profile": "Public",
   "connectServer": "186.182.184.21:44415/TCP",
   "gameServer": "186.182.184.21:45900/TCP",
   "mainExeSHA256": "72D6C9F5C9175C613747211A870AFBD5026D3E6C97E61E5BF2B13EDFD74B846A",
-  "mainDllSHA256": "04E83130DCEE933A6F0E026E9D2871077D74A8DEFB78EB465E14AAD8EEEF858C",
+  "mainDllSHA256": "280EC5282DA16F10AD4878815399FE4704DBA65735DA8305B19D327CC66CF198",
   "serverInfoSHA256": "7C8D7932B8E21687DF7905289098470FE7A578884BBB322E11F087032664FD61",
   "fileCount": 6948,
-  "bytes": 855083500,
+  "bytes": 855172319,
   "launch": "Launcher.exe",
   "launcherIncluded": true,
-  "runtimeTest": "Main.dll and Minimap.ini verified against the reviewed minimap build; public launcher update and external connection still require live validation.",
+  "runtimeTest": "Paquete completo reconstruido desde la base oficial actual; el feed firmado y la actualizacion automatica publica requieren publicacion y validacion externa.",
   "serverAllowlistUpdateRequired": false,
   "serverAllowlistConfigSHA256": "E37338588AA72BB46BD96C192C3F3E24B6BFD521C601F261408F080BE170DBCD"
 }

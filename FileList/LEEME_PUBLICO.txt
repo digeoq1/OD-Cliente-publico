@@ -1,20 +1,13 @@
-OSCURODIAMANTE 99B+ — CLIENTE PÚBLICO CON ACTUALIZADOR
+# OscuroDiamante 99B+ — cliente público
 
-Instalación
-1. Descarga y extrae todo el ZIP en una carpeta nueva. No mezcles sus archivos con otra instalación de MU Online.
-2. Conserva la estructura completa de la carpeta Data.
-3. Ejecuta Launcher.exe (también puedes iniciar Jugar.cmd). El launcher comprueba el feed de actualizaciones firmado y abre el cliente cuando está listo.
+Versión vigente: **1.0.5**. Los clientes instalados con el launcher público consultan el feed firmado y reciben las actualizaciones desde este mismo repositorio al abrir `Launcher.exe`.
 
-Actualizaciones
-El launcher y el actualizador usan un manifiesto firmado con RSA y descargado por HTTPS desde el repositorio oficial de OscuroDiamante. El cliente no requiere instalar el launcher en una subcarpeta.
+- Cliente MU Online 99B+, versión 0.99.28.
+- ConnectServer público: `186.182.184.21:44415/TCP`; GameServer anunciado por ConnectServer.
+- El paquete 1.0.5 se reconstruyó desde los archivos actuales del cliente oficial y conserva el perfil público de conexión.
+- El feed y los archivos están en este repositorio: `LauncherUpdate.json` y `FileList/`.
+- Nota conocida: los campos de texto blancos del minimapa siguen pendientes de corrección.
 
-Conexión
-ConnectServer: 186.182.184.21:44415/TCP
-GameServer: la dirección y el puerto son anunciados por ConnectServer.
-Versión del cliente: 0.99.28.
+Descarga completa: [GitHub Releases](https://github.com/digeoq1/OD-Cliente-publico/releases/latest).
 
-El acceso requiere que el servidor esté disponible. La conexión desde una red externa debe validarse desde esa red.
-
-Minimapa v1.0.4
-- TAB abre o cierra el minimapa.
-- + y - ajustan el zoom; el mapa se muestra girado 180 grados.
+No mezcles esta instalación con otros clientes MU.
