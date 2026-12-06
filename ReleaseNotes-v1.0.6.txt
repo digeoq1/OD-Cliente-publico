@@ -1,0 +1,9 @@
+OscuroDiamante 99B+ — Cliente público v1.0.6
+
+- Incorpora Main.dll R9 compatible con el GameServer oficial operativo y su atestación actual.
+- Conserva Launcher.exe y Updater.exe, así como el perfil público y ServerInfo.sse.
+- Mantiene la actualización automática firmada; el feed compara SHA-256 y descarga solo los archivos que difieren.
+- Preserva las preferencias personales guardadas localmente por Launcher.
+- No incorpora fuentes, configuraciones privadas, SQL, claves ni archivos exclusivos del servidor.
+- La versión pública anterior v1.0.5 permanece disponible para reversión.
+- Los campos blancos del minimapa siguen pendientes de corrección y validación visual.
