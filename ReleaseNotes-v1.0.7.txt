@@ -1,0 +1,6 @@
+OscuroDiamante 99B+ — Cliente público v1.0.7
+
+- Actualiza Main.dll a la versión vigente del cliente oficial, admitida por la allowlist ODIntegrity del servidor actual.
+- Corrige los atributos de terreno de Kalima 7 para evitar el error de carga.
+- Conserva el Launcher, el perfil público y ServerInfo.sse; mantiene el feed firmado y las preferencias locales.
+- La versión anterior permanece disponible para reversión.

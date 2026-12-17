@@ -1,11 +1,11 @@
 {
-  "package": "OscuroDiamante 99B+ - Cliente publico v1.0.6",
+  "package": "OscuroDiamante 99B+ - Cliente público v1.0.7",
   "source": "Cliente oficial actual con perfil de distribucion publica",
   "profile": "Public",
   "connectServer": "186.182.184.21:44415/TCP",
   "gameServer": "186.182.184.21:45900/TCP",
   "mainExeSHA256": "72D6C9F5C9175C613747211A870AFBD5026D3E6C97E61E5BF2B13EDFD74B846A",
-  "mainDllSHA256": "F968F61EEA22B7916B464F2DB8F2BFE3133C25286BF9F756C32B96F36DBFF5A3",
+  "mainDllSHA256": "6424802432F6C27F76002BCE56F7D3894DBBB6C7D828D4DDB6FB45915CF51B6B",
   "serverInfoSHA256": "7C8D7932B8E21687DF7905289098470FE7A578884BBB322E11F087032664FD61",
   "fileCount": 6948,
   "bytes": 855313104,
