@@ -1,17 +1,17 @@
 {
-  "package": "OscuroDiamante 99B+ - Cliente público v1.0.7",
+  "package": "OscuroDiamante 99B+ - Cliente publico v1.0.7",
   "source": "Cliente oficial actual con perfil de distribucion publica",
   "profile": "Public",
   "connectServer": "186.182.184.21:44415/TCP",
   "gameServer": "186.182.184.21:45900/TCP",
   "mainExeSHA256": "72D6C9F5C9175C613747211A870AFBD5026D3E6C97E61E5BF2B13EDFD74B846A",
-  "mainDllSHA256": "6424802432F6C27F76002BCE56F7D3894DBBB6C7D828D4DDB6FB45915CF51B6B",
+  "mainDllSHA256": "1764250C7999DF0881E0B68D9180E69A5D9447DB94A80E18A84AAEAF8D159446",
   "serverInfoSHA256": "7C8D7932B8E21687DF7905289098470FE7A578884BBB322E11F087032664FD61",
   "fileCount": 6948,
-  "bytes": 855313104,
+  "bytes": 855316732,
   "launch": "Launcher.exe",
   "launcherIncluded": true,
-  "runtimeTest": "Incluye Main.dll R9 para el servidor oficial actual; mantiene el perfil publico y los componentes Launcher/Updater existentes.",
+  "runtimeTest": "Main.dll matches the current private client hash accepted by ODIntegrity; public ServerInfo.sse retained. External Launcher/login/world-entry validation remains pending.",
   "serverAllowlistUpdateRequired": false,
-  "serverAllowlistConfigSHA256": "E37338588AA72BB46BD96C192C3F3E24B6BFD521C601F261408F080BE170DBCD"
+  "serverAllowlistConfigSHA256": "DCD4FAADDBD6FF8A3FF7CF32DFF6D63365AD02108E1F9166C34DEC1C52F42067"
 }
