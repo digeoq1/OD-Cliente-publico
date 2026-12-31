@@ -1,13 +1,15 @@
 # OscuroDiamante 99B+ — cliente público
 
-Versión vigente: **1.0.7**. Los clientes instalados con el launcher público consultan el feed firmado y reciben las actualizaciones desde este mismo repositorio al abrir `Launcher.exe`.
+Versión pública vigente del feed: **v1.0.8**.
 
-- Cliente MU Online 99B+, versión 0.99.28.
-- ConnectServer público: `186.182.184.21:44415/TCP`; GameServer anunciado por ConnectServer.
-- La versión 1.0.7 incorpora la Main.dll vigente aceptada por ODIntegrity y el terreno de Kalima 7 corregido para el servidor operativo actual y conserva el Launcher, Updater y perfil público de conexión.
-- El launcher consulta `LauncherUpdate.json`; los archivos se sirven desde `FileList/`.
-- Los campos de texto blancos del minimapa siguen pendientes de corrección.
+El Launcher existente consulta `LauncherUpdate.json` en este repositorio y descarga los archivos desde `FileList/`. Al abrir `Launcher.exe`, los clientes instalados reciben el perfil público y los recursos actualizados.
 
-Descarga completa: [GitHub Releases](https://github.com/digeoq1/OD-Cliente-publico/releases/latest).
+- ConnectServer público: `186.182.184.21:44415/TCP`.
+- `ServerInfo.sse` conserva el perfil WAN y agrega los nombres Crywolf, Raklion y Raklion Hatchery.
+- Se incluyen las correcciones verificadas de 37 recursos de monstruos y Crywolf.
+- Se conserva la pareja pública vigente `main.exe` / `Main.dll`, además de Launcher y Updater.
+- ODIntegrity del servidor está actualizado con la huella pública y conserva la huella del perfil LAN.
 
-No mezcles esta instalación con otros clientes MU.
+El feed tiene firma válida para la clave que confía el Launcher actual. La entrada desde una PC externa no se probó en esta publicación.
+
+Para una instalación nueva, se puede instalar el cliente completo disponible en Releases y abrir `Launcher.exe` para recibir la actualización del feed.

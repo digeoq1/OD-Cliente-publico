@@ -1,0 +1,9 @@
+OscuroDiamante cliente público v1.0.8
+
+- Conserva el endpoint WAN 186.182.184.21:44415 y el Launcher/Updater actuales.
+- Incluye el perfil público con Crywolf, Raklion y Raklion Hatchery.
+- Incluye 37 texturas revisadas del cliente LAN: monstruos Kanturu/Arena, Blue Golem y Soram de Crywolf.
+- Conserva main.exe y Main.dll oficiales actuales; no incorpora la Main candidata ODGuard.
+- ODIntegrity autoriza el nuevo ServerInfo.sse público y mantiene la autorización LAN.
+- Feed firmado con od-launcher-prod-1; 6.947 elementos en el manifiesto.
+- Validación de hashes estática completada. No se probó login desde una instalación externa.
